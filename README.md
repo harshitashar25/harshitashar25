@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hi, I'm Harshita Sharma<br>A Full Stack MERN Developer from India 🇮🇳 with a growing passion for AI/ML
+# About Me:
+Hi, I'm Harshita Sharma<br>A Full Stack MERN Developer from India with a growing passion for AI/ML
 
 
 ## 🌐 Socials:
