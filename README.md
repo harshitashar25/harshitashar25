@@ -1,18 +1,77 @@
-# About Me:
-Hi, I'm Harshita Sharma<br>A Full Stack MERN Developer from India with a growing passion for AI/ML
+<h1 align="center">Hi, I'm Harshita Sharma 👋</h1>
 
+<p align="center">
+  <b>AI Engineer · Software Engineer · Backend &amp; AI Systems</b><br/>
+  Building intelligent systems, scalable backends and agentic applications.
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/harshita-sharma-627446279/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshitas12309@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=harshitashar25&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=harshitashar25&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=harshitashar25&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://harshitashar25.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-harshitashar25.netlify.app-FFE16A?style=for-the-badge&labelColor=101010"/></a>
+  <a href="https://www.linkedin.com/in/harshita-sharma-627446279/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-CFAAFF?style=for-the-badge&logo=linkedin&logoColor=101010&labelColor=101010"/></a>
+  <a href="mailto:harshitas12309@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-F0E7F7?style=for-the-badge&logo=gmail&logoColor=101010&labelColor=101010"/></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=harshitashar25&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧠 About
+
+Fourth-year Integrated Dual Degree (B.Tech + M.Tech) student in Computer Science at **RGIPT** (CGPA 8.57/10, graduating May 2028), building production backend systems and LLM-powered agents:
+
+- Semantic search and retrieval pipelines with ranking over continuously growing indexes
+- Embedding-based failure analysis and LLM evaluation workflows
+- Stateful multi-agent systems with tool use and structured outputs
+- Python backends, SQL and API design
+
+> **LLM proposes, validators dispose, humans decide.**
+
+## 💼 Experience
+
+| Company | Role | When |
+| --- | --- | --- |
+| **Cognecto** — SmartConcurrence Platform | Software Engineer Intern (Backend) | Nov 2026 – Present |
+| **Trodo** — AI Agent Observability Platform | Software Engineer Intern (Backend & AI Systems) | May – Jul 2026 |
+| **Cryptique** — Web3 Product Analytics | Software Engineer Intern | Aug 2025 – Feb 2026 |
+
+Highlights: ~97% infra cost reduction on an agent-observability failure-analysis pipeline (Trodo) and ~90% on a wallet-analytics backend tracking 30+ blockchains (Cryptique).
+
+## 🚀 Featured projects
+
+- **AgentForge** — supervisor-based multi-agent orchestration & evaluation platform: LangGraph, MCP, pgvector retrieval, checkpointing, Langfuse/OpenTelemetry tracing, LLM-as-a-Judge evals. *(2026)*
+- **[MacMind](https://github.com/harshitashar25/MacMind)** — native macOS AI agent in Rust + Tauri + React with a confirm-gated tool registry, local SQLite memory, and Ollama with Gemini fallback. *(2026)*
+- **[Tender & Concurrence Assistant](https://github.com/harshitashar25/cog-tender-approve)** — human-in-the-loop document extraction and tender evaluation pilot (FastAPI, PostgreSQL).
+- **[Emotivox 2.0](https://github.com/harshitashar25/Emotivox2.0)** — voice cloning with YourTTS behind a Flask API and a React frontend.
+- **[Blockchain Fraud Traceability](https://github.com/harshitashar25/BlockChain_Based_Fraud_Detection_System)** — Corda + Spring Boot + AI risk engine + live dashboard.
+
+Full case studies with architecture and engineering decisions: **[harshitashar25.netlify.app](https://harshitashar25.netlify.app/)**
+
+## 🛠️ Tech stack
+
+**Programming** &nbsp;![Python](https://img.shields.io/badge/Python-FFE16A?style=flat-square&logo=python&logoColor=101010&labelColor=101010) ![TypeScript](https://img.shields.io/badge/TypeScript-CFAAFF?style=flat-square&logo=typescript&logoColor=101010&labelColor=101010) ![JavaScript](https://img.shields.io/badge/JavaScript-FFE16A?style=flat-square&logo=javascript&logoColor=101010&labelColor=101010) ![C++](https://img.shields.io/badge/C/C++-CFAAFF?style=flat-square&logo=cplusplus&logoColor=101010&labelColor=101010) ![Java](https://img.shields.io/badge/Java-FFE16A?style=flat-square&logoColor=101010&labelColor=101010) ![SQL](https://img.shields.io/badge/SQL-CFAAFF?style=flat-square&logoColor=101010&labelColor=101010) ![Rust](https://img.shields.io/badge/Rust-FFE16A?style=flat-square&logo=rust&logoColor=101010&labelColor=101010)
+
+**Agentic AI & LLMs** &nbsp;`LangGraph` `LangChain` `MCP` `RAG` `Embeddings` `Semantic Search` `Structured Outputs` `Human-in-the-Loop` `LLM Evaluation`
+
+**Observability & evals** &nbsp;`Langfuse` `OpenTelemetry` `Agent Tracing` `Failure Analysis` `LLM-as-a-Judge`
+
+**Backend & data** &nbsp;`FastAPI` `Node.js` `REST` `WebSockets` `PostgreSQL` `pgvector` `MongoDB` `ChromaDB` `Pydantic`
+
+**Tools** &nbsp;`Docker` `Git` `GitHub Actions` `Linux` `GCP` `pytest` `CI/CD`
+
+## 🏆 Achievements
+
+- 🎓 Reliance Foundation Undergraduate Scholar — top 5,000 of 58,000+ applicants (2024)
+- 🥈 1st Runner-Up, KodeKurrent (IEEE RGIPT, 2025) · 1st Runner-Up, HackaGeek (GeeksforGeeks, 2024)
+- 🥉 2nd Runner-Up, Devbhoomi Cyber Hackathon 3.0 (2025)
+- Top 10, Sphinx Hackathon (MNIT Jaipur, 2024) · Semi-Finalist, Dark Patterns Buster (Govt. of India, 2024)
+- Agile Scrum Master Certified (2026)
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=harshitashar25&show_icons=true&hide_border=false&bg_color=F0E7F7&title_color=101010&text_color=101010&icon_color=A97CF0&border_color=101010"/>
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitashar25&layout=compact&hide_border=false&bg_color=FFE16A&title_color=101010&text_color=101010&border_color=101010"/>
+</p>
+
+## 📫 Let's talk
+
+Open to **AI Engineering** and **Software Engineering** opportunities — agentic systems, retrieval, evaluation and backend infrastructure.
+Reach me at [harshitas12309@gmail.com](mailto:harshitas12309@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/harshita-sharma-627446279/).
